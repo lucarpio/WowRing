@@ -1,0 +1,24 @@
+## Interface: 16001
+## AllowLoadGameType: standard, camelot
+## Title: |cff00d1ffWowRing|r
+## Notes: Customizable radial rings by class and faction for spells, macros, and consumables (Eat/Drink).
+## Notes-esES: Anillos radiales personalizables por clase y faccion para habilidades, macros y consumibles (Comer/Tomar).
+## Notes-esMX: Anillos radiales personalizables por clase y faccion para habilidades, macros y consumibles (Comer/Tomar).
+## OptionalDeps: EllesmereUI, LibSharedMedia-3.0
+## Author: WowRing
+## Version: 1.0.0
+## SavedVariables: WowRingDB
+## SavedVariablesPerCharacter: WowRingCharDB
+
+Compat.lua
+Localization.lua
+Fonts.lua
+EllesmereSkin.lua
+Themes.lua
+SmartItems.lua
+Database.lua
+SecureEngine.lua
+RingUI.lua
+ConfigUI.lua
+MinimapButton.lua
+Core.lua

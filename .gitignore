@@ -1,0 +1,48 @@
+# OS files
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+.DS_Store
+
+# Editors / IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Python (tools/)
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+
+# Packaging / Releases
+.release/
+*.zip
+
+# Local temp / logs / secrets
+*.log
+*.tmp
+*.bak
+.env
+.env.*
+
+# AI agent handoff / instructions / context
+HANDOFF.md
+AGENTS.md
+CLAUDE.md
+GEMINI.md
+.agents/
+.claude/
+.gemini/
+.cursor/
+.cursorrules
+.windsurf/
+.antigravity/
+.copilot/
+*.plan.md
+
+# Local build / art generation scripts
+tools/
